@@ -1,6 +1,6 @@
 {
   "lord": {
-    "StrengthMultiplier": 0.9,
+    "StrengthMultiplier": 2.0,
       "DotColour": "Yellow",
       "DotCount": 1,
       "Type": "Europ"
@@ -97,19 +97,19 @@
     "DefSiegeEngineBuildDelay": 40,
     "Unknown072": 400,
     "Unknown073": 60,
-    "RecruitProbDefDefault": 25,
-    "RecruitProbDefWeak": 100,
-    "RecruitProbDefStrong": 25,
-    "RecruitProbRaidDefault": 55,
-    "RecruitProbRaidWeak": 0,
-    "RecruitProbRaidStrong": 25,
-    "RecruitProbAttackDefault": 45,
-    "RecruitProbAttackWeak": 0,
-    "RecruitProbAttackStrong": 60,
-    "SortieUnitRangedMin": 6,
-    "SortieUnitRanged": "EuropArcher",
+    "RecruitProbDefDefault": 0,
+    "RecruitProbDefWeak": 0,
+    "RecruitProbDefStrong": 15,
+    "RecruitProbRaidDefault": 50,
+    "RecruitProbRaidWeak": 70,
+    "RecruitProbRaidStrong": 15,
+    "RecruitProbAttackDefault": 50,
+    "RecruitProbAttackWeak": 30,
+    "RecruitProbAttackStrong": 70,
+    "SortieUnitRangedMin": 1,
+    "SortieUnitRanged": "Assassin",
     "SortieUnitMeleeMin": 12,
-    "SortieUnitMelee": "Spearman",
+    "SortieUnitMelee": "Maceman",
     "DefDiggingUnitMax": 10,
     "DefDiggingUnit": "Slave",
     "RecruitInterval": 1,
@@ -137,7 +137,7 @@
     "RaidUnit5": "Assassin",
     "RaidUnit6": "Spearman",
     "RaidUnit7": "Assassin",
-    "RaidUnit8": "Pikeman",
+    "RaidUnit8": "Spearman",
     "HarassingSiegeEngine1": "None",
     "HarassingSiegeEngine2": "None",
     "HarassingSiegeEngine3": "None",
@@ -204,4 +204,5 @@
 	"RunningUnits_Slingers": 1,
 	"RunningUnits_Slaves": 1
   }
+
 }
